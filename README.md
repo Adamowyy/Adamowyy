@@ -24,8 +24,7 @@ Feel free to reach out via the contact form on my website or my [![email](https:
 
 ---
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Adamowyy&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Adamowyy&layout=donut&langs_count=4&theme=material-palenight)](https://github-stats-extended.vercel.app/api/top-langs?username=Adamowyy&layout=donut&langs_count=4&theme=material-palenight)[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Adamowyy&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=material-palenight)](https://github-stats-extended.vercel.app/api?username=Adamowyy&rank_icon=github&custom_title=GitHub%20Stats&show_icons=true&include_all_commits=true&theme=material-palenight)
 
 ---
 
